@@ -6,6 +6,8 @@ import About from './sections/About'
 import Services from './sections/Services'
 import Process from './sections/Process'
 import Contact from './sections/Contact'
+import BookingSection from './components/booking/BookingSection'
+import LocalBusinessSchema from './components/LocalBusinessSchema'
 import './App.css'
 
 function App() {
@@ -29,6 +31,7 @@ function App() {
 
   return (
     <>
+      <LocalBusinessSchema />
       <a className="skip-link" href="#main">
         Przejdź do treści
       </a>
@@ -38,6 +41,7 @@ function App() {
         <About />
         <Services />
         <Process />
+        <BookingSection />
         <Contact />
       </main>
       <Footer />

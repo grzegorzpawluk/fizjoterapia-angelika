@@ -1,4 +1,6 @@
 import { ArrowUpRight, Mail } from 'lucide-react'
+import { business } from '../data/business'
+import BookingLink from '../components/booking/BookingLink'
 
 function Contact() {
   return (
@@ -11,18 +13,28 @@ function Contact() {
             Masz pytania lub chcesz umówić wizytę? Napisz — z przyjemnością
             odpowiem i wspólnie ustalimy, co będzie dla Ciebie najlepsze.
           </p>
-          <a className="contact-email" href="mailto:angelikapawlukfizjo@gmail.com">
+          <p className="contact-business-name">{business.businessName}</p>
+          <address className="contact-address">
+            {business.address.streetAddress}
+            <br />
+            {business.address.postalCode} {business.address.city}
+          </address>
+          <a className="contact-email" href={`mailto:${business.email}`}>
             <Mail size={18} strokeWidth={1.7} aria-hidden="true" />
-            angelikapawlukfizjo@gmail.com
+            {business.email}
+          </a>
+          <a
+            className="button button-outline contact-map-link"
+            href={business.googleMapsSearchUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Zobacz lokalizację na mapie <ArrowUpRight size={15} aria-hidden="true" />
           </a>
         </div>
-        <a
-          className="button button-primary"
-          href="mailto:angelikapawlukfizjo@gmail.com?subject=Um%C3%B3wienie%20wizyty"
-          data-reveal
-        >
-          Napisz wiadomość <ArrowUpRight size={16} aria-hidden="true" />
-        </a>
+        <BookingLink className="button button-primary contact-booking-link">
+          Umów wizytę <ArrowUpRight size={16} aria-hidden="true" />
+        </BookingLink>
       </div>
     </section>
   )

@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
+import { business } from '../data/business'
+import BookingLink from './booking/BookingLink'
 
 const navigation = [
   { label: 'O mnie', href: '#o-mnie' },
@@ -35,11 +37,11 @@ function Header() {
   return (
     <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="header-inner">
-        <a className="brand" href="#poczatek" onClick={closeMenu} aria-label="Fizjoterapia Angelika Pawluk — strona główna">
+        <a className="brand" href="#poczatek" onClick={closeMenu} aria-label={`${business.businessName} — strona główna`}>
           <img
             className="brand-logo"
             src={`${import.meta.env.BASE_URL}images/logo-angelika.png`}
-            alt="mgr Angelika Pawluk — Fizjoterapia"
+            alt={`${business.professionalName} — Fizjoterapia`}
           />
         </a>
         <nav id="mobile-navigation" className={`main-nav${menuOpen ? ' is-open' : ''}`} aria-label="Nawigacja główna">
@@ -49,9 +51,9 @@ function Header() {
             </a>
           ))}
         </nav>
-        <a className="button button-primary header-cta" href="mailto:angelikapawlukfizjo@gmail.com?subject=Um%C3%B3wienie%20wizyty">
+        <BookingLink className="button button-primary header-cta">
           Umów wizytę <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
-        </a>
+        </BookingLink>
         <button
           className="menu-toggle"
           type="button"

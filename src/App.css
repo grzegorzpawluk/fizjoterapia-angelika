@@ -554,6 +554,61 @@ p {
   line-height: 1.75;
 }
 
+.booking-section {
+  background: var(--color-surface);
+}
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 0.72fr);
+  align-items: center;
+  gap: clamp(40px, 8vw, 110px);
+}
+
+.booking-copy {
+  max-width: 590px;
+}
+
+.booking-copy .section-lead {
+  max-width: 510px;
+}
+
+.booksy-widget {
+  padding: 28px;
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+}
+
+.booksy-message {
+  margin-bottom: 12px;
+  color: var(--color-primary);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.65;
+}
+
+.booksy-note {
+  margin-bottom: 20px;
+  color: var(--color-text-muted);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.contact-business-name {
+  margin-bottom: 5px;
+  color: var(--color-primary);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.contact-address {
+  margin-bottom: 15px;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  font-style: normal;
+  line-height: 1.7;
+}
+
 .contact-section {
   position: relative;
   padding-block: 112px;
@@ -607,6 +662,12 @@ p {
   font-weight: 600;
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
+}
+
+.contact-map-link {
+  display: flex;
+  width: fit-content;
+  margin-top: 21px;
 }
 
 .contact-panel > .button {
@@ -962,6 +1023,15 @@ p {
   .contact-panel {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .booksy-widget {
+    padding: 22px;
   }
 
   .contact-title {

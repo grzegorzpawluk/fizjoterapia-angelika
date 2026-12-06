@@ -1,3 +1,5 @@
+import { business } from '../data/business'
+
 const footerNavigation = [
   { label: 'O mnie', href: '#o-mnie' },
   { label: 'Usługi', href: '#uslugi' },
@@ -17,11 +19,11 @@ function Footer() {
               <img
                 className="footer-logo"
                 src={`${import.meta.env.BASE_URL}images/logo-angelika.png`}
-                alt="mgr Angelika Pawluk — Fizjoterapia"
+                alt={`${business.professionalName} — Fizjoterapia`}
               />
             </a>
-            <a className="footer-contact" href="mailto:angelikapawlukfizjo@gmail.com">
-              angelikapawlukfizjo@gmail.com
+            <a className="footer-contact" href={`mailto:${business.email}`}>
+              {business.email}
             </a>
           </div>
           <nav className="footer-links" aria-label="Nawigacja w stopce">
@@ -31,7 +33,7 @@ function Footer() {
           </nav>
         </div>
         <div className="footer-bottom">
-          <span>© {copyrightYear} Fizjoterapia Angelika Pawluk</span>
+          <span>© {copyrightYear} {business.businessName}</span>
           <a className="footer-privacy" href="#polityka-prywatnosci">
             Polityka prywatności
           </a>

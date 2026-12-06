@@ -1,4 +1,6 @@
 import { ArrowDown, ArrowUpRight, Leaf } from 'lucide-react'
+import { business } from '../data/business'
+import BookingLink from '../components/booking/BookingLink'
 
 function Hero() {
   return (
@@ -8,7 +10,7 @@ function Hero() {
           <img
             className="hero-logo"
             src={`${import.meta.env.BASE_URL}images/logo-angelika.png`}
-            alt="mgr Angelika Pawluk — Fizjoterapia"
+            alt={`${business.professionalName} — Fizjoterapia`}
           />
           <p className="eyebrow">Fizjoterapia · indywidualne podejście</p>
           <h1 className="hero-title">
@@ -20,9 +22,9 @@ function Hero() {
             w tempie, które pozwala poczuć się pewniej w swoim ciele.
           </p>
           <div className="hero-actions">
-            <a className="button button-primary" href="mailto:angelikapawlukfizjo@gmail.com?subject=Um%C3%B3wienie%20wizyty">
+            <BookingLink className="button button-primary">
               Umów wizytę <ArrowUpRight size={16} aria-hidden="true" />
-            </a>
+            </BookingLink>
             <a className="button button-outline" href="#o-mnie">
               Poznaj mnie <ArrowDown size={15} aria-hidden="true" />
             </a>
