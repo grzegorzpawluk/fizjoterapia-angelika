@@ -36,8 +36,11 @@ function Header() {
     <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="header-inner">
         <a className="brand" href="#poczatek" onClick={closeMenu} aria-label="Fizjoterapia Angelika Pawluk — strona główna">
-          <span className="brand-mark" aria-hidden="true">AP</span>
-          <span className="brand-name">Fizjoterapia<br />Angelika Pawluk</span>
+          <img
+            className="brand-logo"
+            src={`${import.meta.env.BASE_URL}images/logo-angelika.png`}
+            alt="mgr Angelika Pawluk — Fizjoterapia"
+          />
         </a>
         <nav id="mobile-navigation" className={`main-nav${menuOpen ? ' is-open' : ''}`} aria-label="Nawigacja główna">
           {navigation.map((item) => (

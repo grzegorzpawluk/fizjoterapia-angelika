@@ -1,9 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lato:wght@400;500;600;700&display=swap');
 
 :root {
-  font-family: 'DM Sans', sans-serif;
-  color: #242a24;
-  background: #f8f7f3;
+  font-family: 'Lato', sans-serif;
+  color: var(--color-text);
+  background: var(--color-background);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -11,16 +11,17 @@
   font-optical-sizing: auto;
   font-weight: 400;
 
-  --color-paper: #f8f7f3;
-  --color-paper-deep: #f0eee7;
-  --color-white: #fffefa;
-  --color-ink: #242a24;
-  --color-muted: #6b7169;
-  --color-green: #315746;
-  --color-green-dark: #233f33;
-  --color-sage: #dce5dc;
-  --color-sand: #e9dfd0;
-  --font-display: 'Manrope', sans-serif;
+  --color-background: #FBF9F6;
+  --color-surface: #FFFFFF;
+  --color-primary: #354238;
+  --color-primary-soft: #929984;
+  --color-accent: #DFAEAC;
+  --color-accent-soft: #F3E4E1;
+  --color-beige: #C9B69F;
+  --color-text: #343A35;
+  --color-text-muted: #77786F;
+  --color-border: #E8E1DA;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
   --content-width: 1240px;
 }
 
@@ -34,14 +35,14 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: 0;
   margin: 0;
 }
 
 body,
 button,
 a {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Lato', sans-serif;
 }
 
 button,
@@ -63,12 +64,12 @@ img {
 }
 
 ::selection {
-  color: var(--color-white);
-  background: var(--color-green);
+  color: var(--color-surface);
+  background: var(--color-primary);
 }
 
 :focus-visible {
-  outline: 2px solid #8a5d34;
+  outline: 2px solid var(--color-primary-soft);
   outline-offset: 4px;
 }
 

@@ -12,10 +12,13 @@ function Footer() {
     <footer className="site-footer">
       <div className="footer-inner">
         <div className="footer-main">
-          <div>
+          <div className="footer-brand-column">
             <a className="brand" href="#poczatek">
-              <span className="brand-mark" aria-hidden="true">AP</span>
-              <span className="brand-name">Fizjoterapia<br />Angelika Pawluk</span>
+              <img
+                className="footer-logo"
+                src={`${import.meta.env.BASE_URL}images/logo-angelika.png`}
+                alt="mgr Angelika Pawluk — Fizjoterapia"
+              />
             </a>
             <a className="footer-contact" href="mailto:angelikapawlukfizjo@gmail.com">
               angelikapawlukfizjo@gmail.com
